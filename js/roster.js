@@ -24,5 +24,10 @@ window.SENQ_ROSTER = [
     ] },
   { name: "ScaloKaden", tracks: [
       { title: "EmmaXO - Still Choosing You (Prod. Senquiii) (Feat. ScaloKaden)", youtube: "kT7on5Adu-I" }
+    ] },
+  { name: "Kagen", tracks: [
+      { title: "Kagen - 消えていく(Prod Senquiii)", youtube: "R8uIJnDbkgo" },
+      { title: "Kagen - 僕を返して (Prod. Senquiii)", youtube: "JJTEL6Na094" },
+      { title: "Kagen - 届かない叫び (Prod. Senquiii)", youtube: "0R5h7jIlfE0" }
     ] }
 ];
