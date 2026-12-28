@@ -2,9 +2,9 @@
   SENQUIII roster (Work With Senquiii tab).
   For each track, paste the YouTube video ID (the part after "watch?v=") into `youtube`.
   Leave youtube: "" to show a "Coming soon" slot.
-  CHANNEL_URL: replace with the Senquiii YouTube channel link.
+  CHANNEL_URL: the Senquiii YouTube channel link.
 */
-window.SENQ_CHANNEL_URL = "https://www.youtube.com/@YOUR_CHANNEL"; // PLACEHOLDER
+window.SENQ_CHANNEL_URL = "https://www.youtube.com/@Senquiii";
 
 window.SENQ_ROSTER = [
   { name: "7eventeen", tracks: [
@@ -28,6 +28,7 @@ window.SENQ_ROSTER = [
   { name: "Kagen", tracks: [
       { title: "Kagen - 消えていく(Prod Senquiii)", youtube: "R8uIJnDbkgo" },
       { title: "Kagen - 僕を返して (Prod. Senquiii)", youtube: "JJTEL6Na094" },
-      { title: "Kagen - 届かない叫び (Prod. Senquiii)", youtube: "0R5h7jIlfE0" }
+      { title: "Kagen - 届かない叫び (Prod. Senquiii)", youtube: "0R5h7jIlfE0" },
+      { title: "Kagen - 届かないままの声 (Prod. Senquiii) (Bonus Track)", youtube: "EfsY8xGFzH8" }
     ] }
 ];

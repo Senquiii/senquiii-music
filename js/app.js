@@ -205,7 +205,7 @@
         ? '<div class="vid-wrap"><button class="vid" data-yt="' + esc(t.youtube) + '" aria-label="Play ' + esc(t.title) + '"><img src="https://i.ytimg.com/vi/' + esc(t.youtube) + '/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></span></button><span class="vid-cap">' + esc(t.title) + "</span></div>"
         : '<div class="vid-wrap"><div class="vid soon"><span>Coming soon</span></div><span class="vid-cap muted">New track</span></div>').join("");
       return '<article class="artist"><div class="artist-head"><span class="avatar" aria-hidden="true">' + esc(initials(a.name)) + '</span><div><h3>' + esc(a.name) + '</h3><span class="artist-sub">' + (a.tracks.filter((t) => t.youtube).length ? a.tracks.filter((t) => t.youtube).length + " on the channel" : "Videos coming soon") + "</span></div></div><div class=\"vids\">" + vids + "</div>" +
-        (channelOk ? '<a class="channel-link" href="' + esc(channel) + '" target="_blank" rel="noopener">Watch on the Senquiii channel →</a>' : "") + "</article>";
+        (channelOk ? '<a class="channel-link" href="' + esc(channel) + '" target="_blank" rel="noopener noreferrer">Watch on the Senquiii channel →</a>' : "") + "</article>";
     }).join("");
     root.addEventListener("click", (e) => {
       const v = e.target.closest(".vid[data-yt]"); if (!v) return;
