@@ -42,7 +42,7 @@ Search the project for these exact strings and replace them:
 | `[PAYPAL_LINK_PLACEHOLDER]` | The real PayPal link, e.g. `https://paypal.me/yourname` | `js/config.js` (`PAYPAL_LINK`) and the three links in `index.html` |
 | `https://formspree.io/f/YOUR_CONTACT_FORM_ID` | A Formspree (or similar) form URL for contact messages | `js/config.js` (`CONTACT_ENDPOINT`) and the contact `<form action>` |
 | `https://formspree.io/f/YOUR_FORM_ID` | A form URL for music submissions | `js/config.js` (`FORM_ENDPOINT`) and the submission `<form action>` |
-| `https://www.youtube.com/@YOUR_CHANNEL` | The channel URL | `js/roster.js` |
+| `https://www.youtube.com/@Senquiii` | The channel URL | `js/roster.js` |
 
 One command does the two main swaps (macOS: use `sed -i ''`):
 
