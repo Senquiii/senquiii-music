@@ -50,7 +50,7 @@
       $$("[data-page]").forEach((p) => (p.hidden = p.dataset.page !== id));
       $$(".site-nav a").forEach((a) => { const on = a.dataset.tab === id; a.classList.toggle("active", on); on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"); });
       menuCurrent.textContent = TITLES[id] || "Home";
-      document.title = id === "home" ? "SENQUIII Music Lab: Lessons, Craft & Community" : (TITLES[id] + " · SENQUIII Music Lab");
+      document.title = id === "home" ? "Senquiii — Music Producer and Artist | SENQUIII Music Lab" : (TITLES[id] + " · SENQUIII Music Lab");
       current = id;
       document.dispatchEvent(new CustomEvent("senq:page", { detail: id }));
     }
