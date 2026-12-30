@@ -20,7 +20,7 @@
   });
   $$("[data-hide-without]").forEach((el) => { if (!has(el.dataset.hideWithout)) el.remove(); });
   $$("[data-show-without]").forEach((el) => { if (!has(el.dataset.showWithout)) el.hidden = false; else el.remove(); });
-  $$(".site-nav a").forEach((a) => { if (a.dataset.tab && !has(a.dataset.tab)) a.remove(); });
+  $$(".site-nav a").forEach((a) => { if (!has(a.dataset.tab)) a.remove(); });
 
   // numbering follows the nav order, so removing a tab renumbers everything
   const order = $$(".site-nav a").map((a) => a.dataset.tab);
